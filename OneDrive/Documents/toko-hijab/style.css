@@ -1,0 +1,145 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #5a7324;
+    margin: 0;
+    padding: 0;
+    color: #72386a;
+}
+
+header {
+    background-color: #8573d4;
+    color: rgb(53, 78, 125);
+    text-align: center;
+    padding: 1.5rem;
+    box-shadow: 0 4px 6px rgba(79, 224, 229, 0.1);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Katalog Produk */
+.katalog {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.card {
+    background: rgb(67, 198, 227);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(75, 205, 210, 0.05);
+    transition: transform 0.3s;
+    text-align: center;
+    padding-bottom: 1rem;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background-color: #ab23ad; /* Placeholder jika foto belum ada */
+}
+
+.card h3 {
+    margin: 1rem 0 0.5rem 0;
+    color: #606c38;
+}
+
+.card .harga {
+    color: #e3ec63;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d4a373;
+    color: rgb(241, 238, 67);
+    padding: 0.6rem 1.2rem;
+    text-decoration: none;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    margin-top: 1rem;
+    font-size: 1rem;
+}
+
+.btn:hover {
+    background-color: #b76a53;
+}
+
+/* Form & Keranjang */
+.box-info {
+    background: rgb(231, 94, 94);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-top: 2rem;
+}
+
+input[type="text"], input[type="number"], textarea {
+    width: 100%;
+    padding: 0.8rem;
+    margin: 0.5rem 0 1.5rem 0;
+    border: 1px solid #ec4a4a;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+table th, table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ac9780;
+}
+/* Style Tambahan untuk CRUD Admin */
+.btn-edit {
+    background-color: #e9c46a;
+    color: #b19e9e;
+    padding: 0.4rem 0.8rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-right: 0.5rem;
+}
+
+.btn-delete {
+    background-color: #a89a7b;
+    color: rgb(151, 151, 107);
+    padding: 0.4rem 0.8rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.btn-edit:hover { background-color: #dd54a6; }
+.btn-delete:hover { background-color: #922076; }
+
+.flex-container {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.flex-child {
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .flex-container {
+        flex-direction: column;
+    }
+}
